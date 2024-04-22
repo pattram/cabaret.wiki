@@ -50,7 +50,7 @@
 
 ## <span id = "S">S</span>
 
-* [Simon Pichler](https://simonpichler.com)
+* [Simon Pichler](https://simonpichler.com), Kabarettist und Universalgenie
 
 ## <span id = "T">T</span>
 
