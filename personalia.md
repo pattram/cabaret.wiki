@@ -14,6 +14,8 @@
 
 ## <span id = "C">C</span>
 
+* [Chrissi Buchmasser](https://chrissibuchmasser.at/), Kabarettistin
+* [Christina Kiesler](https://christinathekiesler.at), Schauspielerin und Kabarettistin
 * [Christine Teichmann](https://www.kabarettarchiv.at/Christine-Teichmann), Kabarettistin
 
 ## <span id = "D">D</span>
