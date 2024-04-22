@@ -50,6 +50,8 @@
 
 ## <span id = "S">S</span>
 
+* [Simon Pichler](https://simonpichler.com)
+
 ## <span id = "T">T</span>
 
 ## <span id = "U">U</span>
