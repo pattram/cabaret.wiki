@@ -10,9 +10,11 @@
 
 ## <span id = "A">A</span>
 
-## <span id = "B">C</span>
+## <span id = "B">B</span>
 
 ## <span id = "C">C</span>
+
+* [Christine Teichmann](https://www.kabarettarchiv.at/Christine-Teichmann), Kabarettistin
 
 ## <span id = "D">D</span>
 
@@ -54,6 +56,7 @@
 
 ## <span id = "S">S</span>
 
+* [Seppi Neubauer](https://seppineubauer.at), Kabarettist
 * [Simon Pichler](https://kabarettarchiv.at/Biografie-Simon-Pichler), Kabarettist und Universalgenie
 * [Suse Lichtenberger](https://suselichtenberger.com), Schauspielerin und Kabarettistin
 
