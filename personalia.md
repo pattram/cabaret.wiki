@@ -25,6 +25,8 @@
 
 ## <span id = "E">E</span>
 
+* [Ernst Sigot](https://www.adk-bayern.com/fachakademie/menschen/studentinnen/absolventinnen/alumni/detail/ernst-sigot), Schauspieler und Kabarettist
+
 ## <span id = "F">F</span>
 
 ## <span id = "G">G</span>
