@@ -63,7 +63,7 @@
 
 ## <span id = "V">V</span>
 
-* [Vinz Binder](https://vinzbinder.com), Psychiater und Kabarettist
+* [Vinz Binder](https://vinzbinder.com/programme), Psychiater und Kabarettist
 
 ## <span id = "W">W</span>
 
