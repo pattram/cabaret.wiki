@@ -1,2 +1,10 @@
 * [Home](https://github.com/pattram/cabaret/wiki)
+* [6. April 2023](https://github.com/pattram/cabaret/wiki/7-April-2023)
+* [9. Juli 2023](https://github.com/pattram/cabaret/wiki/7-Juli-2023)
+* [27. August 2023](https://github.com/pattram/cabaret/wiki/27-August-2023)
+* [17. September 2023](https://github.com/pattram/cabaret/wiki/17-September-2023)
+* [18. Februar 2024](https://github.com/pattram/cabaret/wiki/18-Februar-2024)
 * [7. April 2024](https://github.com/pattram/cabaret/wiki/7-April-2024)
+* [5. Mai 2024](https://github.com/pattram/cabaret/wiki/5-Mai-2024)
+* [Personalia](https://github.com/pattram/cabaret/wiki/personalia)
+
