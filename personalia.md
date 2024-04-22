@@ -34,6 +34,8 @@
 
 ## <span id = "L">L</span>
 
+* [Leo Lukas](https://kabarettarchiv.at/Biografie-Leo-Lukas), Kabarettist
+
 ## <span id = "M">M</span>
 
 ## <span id = "N">N</span>
