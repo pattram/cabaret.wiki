@@ -55,7 +55,7 @@
 ## <span id = "S">S</span>
 
 * [Simon Pichler](https://kabarettarchiv.at/Biografie-Simon-Pichler), Kabarettist und Universalgenie
-* [Suse Lichtenberger](https://suselichtenberger.com), Kabarettistin
+* [Suse Lichtenberger](https://suselichtenberger.com), Schauspielerin und Kabarettistin
 
 ## <span id = "T">T</span>
 
