@@ -25,6 +25,8 @@
 
 ## <span id = "E">E</span>
 
+* [Elke Körbitz](https://menopausen.at/), eine Hälfte der Menopausen
+
 * [Ernst Sigot](https://www.adk-bayern.com/fachakademie/menschen/studentinnen/absolventinnen/alumni/detail/ernst-sigot), Schauspieler und Kabarettist
 
 ## <span id = "F">F</span>
@@ -70,6 +72,8 @@
 ## <span id = "T">T</span>
 
 ## <span id = "U">U</span>
+
+* [Ulli Brantner](https://menopausen.at/), eine Hälfte der Menopausen
 
 ## <span id = "V">V</span>
 
