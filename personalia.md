@@ -50,7 +50,7 @@
 
 ## <span id = "S">S</span>
 
-* [Simon Pichler](https://simonpichler.com), Kabarettist und Universalgenie
+* [Simon Pichler](https://simonpichler.com), Kabarettist und Universalgenie, zum [Kabarett Archiv](https://kabarettarchiv.at/Biografie-Simon-Pichler)
 
 ## <span id = "T">T</span>
 
