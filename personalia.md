@@ -10,7 +10,7 @@
 
 ## <span id = "A">A</span>
 
-[Anja Grinschgl](https://anja-grinschgl.at), Schauspielerin und Kabarettistin
+* [Anja Grinschgl](https://anja-grinschgl.at), Schauspielerin und Kabarettistin
 
 ## <span id = "B">B</span>
 
@@ -44,6 +44,8 @@
 ## <span id = "K">K</span>
 
 * [Klaus Melem](https://www.kug.ac.at/universitaet/organisation/institute/institut-3-saiteninstrumente/mitarbeiterinnen/mitarbeiterin-detail/klaus-melem), Musiker
+
+* Klemens Karch, Pädagoge und Kabarettist
 
 ## <span id = "L">L</span>
 
