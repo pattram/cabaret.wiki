@@ -10,10 +10,13 @@
 
 ## <span id = "A">A</span>
 
+[Anja Grinschgl](https://anja-grinschgl.at), Schauspielerin und Kabarettistin
+
 ## <span id = "B">B</span>
 
 ## <span id = "C">C</span>
 
+* Charly Blaha, Kabarettist
 * [Chrissi Buchmasser](https://chrissibuchmasser.at/), Kabarettistin
 * [Christina Kiesler](https://christinathekiesler.at), Schauspielerin und Kabarettistin
 * [Christine Teichmann](https://www.kabarettarchiv.at/Christine-Teichmann), Kabarettistin
