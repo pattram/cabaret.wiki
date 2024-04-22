@@ -28,6 +28,8 @@
 
 ## <span id = "J">J</span>
 
+* [Johanna Wagmeier](https://www.krone.at/2994404), Lehrerin und Kabarettistin
+
 ## <span id = "K">K</span>
 
 * [Klaus Melem](https://www.kug.ac.at/universitaet/organisation/institute/institut-3-saiteninstrumente/mitarbeiterinnen/mitarbeiterin-detail/klaus-melem), Musiker
@@ -60,6 +62,8 @@
 ## <span id = "U">U</span>
 
 ## <span id = "V">V</span>
+
+* [Vinz Binder](https://vinzbinder.com), Psychiater und Kabarettist
 
 ## <span id = "W">W</span>
 
