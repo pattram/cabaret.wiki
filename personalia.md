@@ -27,6 +27,8 @@
 
 * [Elke Körbitz](https://menopausen.at/), eine Hälfte der Menopausen
 
+* Elisabeth Pechmann, Betriebswirtin und Wirtschaftspsychologin
+ 
 * [Ernst Sigot](https://www.adk-bayern.com/fachakademie/menschen/studentinnen/absolventinnen/alumni/detail/ernst-sigot), Schauspieler und Kabarettist
 
 ## <span id = "F">F</span>
@@ -50,6 +52,8 @@
 ## <span id = "L">L</span>
 
 * [Leo Lukas](https://kabarettarchiv.at/Biografie-Leo-Lukas), Kabarettist
+
+* [Ludwig Müller](https://ludwig-mueller.at/), Oberösterreicher, Extiroler, Neomünchner. Kabarettist, Autor, Texter, Pointenschreiber, Wordaholic und Kaffeehausdichter
 
 ## <span id = "M">M</span>
 
