@@ -6,5 +6,6 @@
 * [18. Februar 2024](https://github.com/pattram/cabaret/wiki/18.2.2024)
 * [7. April 2024](https://github.com/pattram/cabaret/wiki/7.4.2024)
 * [5. Mai 2024](https://github.com/pattram/cabaret/wiki/5.5.2024)
+* [16. Juni 2024](https://github.com/pattram/cabaret/wiki/16.6.2024)
 * [Personalia](https://github.com/pattram/cabaret/wiki/personalia)
 
