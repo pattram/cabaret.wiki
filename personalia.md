@@ -13,7 +13,7 @@
 * [Anja Grinschgl](https://anja-grinschgl.at), Schauspielerin und Kabarettistin
 
 ## <span id = "B">B</span>
-* [bernadette Kitzik](http://bernadettekizik.at/), Schauspielerin und Kabarettistin
+* [Bernadette Kizik](http://bernadettekizik.at/), Schauspielerin und Kabarettistin
 ## <span id = "C">C</span>
 
 * Charly Blaha, Kabarettist
