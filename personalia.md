@@ -13,7 +13,7 @@
 * [Anja Grinschgl](https://anja-grinschgl.at), Schauspielerin und Kabarettistin
 
 ## <span id = "B">B</span>
-
+* [bernadette Kitzik](http://bernadettekizik.at/), Schauspielerin und Kabarettistin
 ## <span id = "C">C</span>
 
 * Charly Blaha, Kabarettist
@@ -61,7 +61,7 @@
 
 ## <span id = "N">N</span>
 
-[Nicoló Loro Ravenni](https://www.ms-kalsdorf.at/nicolo-loro-ravenni), Musiker und Kabarettist
+* [Nicoló Loro Ravenni](https://www.ms-kalsdorf.at/nicolo-loro-ravenni), Musiker und Kabarettist
 
 ## <span id = "O">O</span>
 
