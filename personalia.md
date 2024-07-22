@@ -61,6 +61,8 @@
 
 ## <span id = "N">N</span>
 
+[Nicoló Loro Ravenni](https://www.ms-kalsdorf.at/nicolo-loro-ravenni), Musiker und Kabarettist
+
 ## <span id = "O">O</span>
 
 ## <span id = "P">P</span>
